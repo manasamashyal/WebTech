@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Daily Brew</title>
+    <style>
+        /* 1. Basic Setup */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #845d28;
+            color: #333;
+        }
+
+        /* 2. Header & Menu */
+        header {
+            background-color: #4b3621; /* Dark Brown */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav{
+            background-color: #0f0f0e;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        /* 3. Hero / Main Title */
+        .hero {
+            padding: 50px 20px;
+            text-align: center;
+            background-color: #f3f0ed;
+        }
+
+        /* 4. The Product Section (The "Cards") */
+        .container {
+            display: flex;          /* This puts items side-by-side */
+            flex-wrap: wrap;       /* This makes items move to next line on small screens */
+            justify-content: center;
+            padding: 40px;
+            gap: 20px;             /* Space between cards */
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #ddd;
+            width: 300px;
+            border-radius: 10px;
+            overflow: hidden;      /* Makes sure image corners are rounded */
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;           /* Image fills the card width */
+            height: 200px;
+            object-fit: cover;     /* Crops image perfectly */
+        }
+
+        .card-info {
+            padding: 20px;
+        }
+
+        .btn {
+            background-color: #a67c52;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+             #photoblock{
+            height: 85vh;
+            background-color: rgb(156, 107, 61);
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        #left,#right{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            height: 300px;
+            width: 300px;
+            background-color: white;
+            border-radius: 0px;
+            box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.5);
+        }
+
+
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Architectural Web Page</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Shop</a>
+
+            <div id="photoblock">
+        <div id="left">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.CisTLGeqxhVDvKMqfBVyDwHaE8?pid=Api&P=0&h=180" alt="" height="250px" width="300px">
+        </div>
+        <div id="right">
+            <img src="https://www.thewowstyle.com/wp-content/uploads/2015/01/5214133fe8e44e541e000058_sunny-side-house-wallflower-architecture-design_26__house_10e.jpg" 
+            alt="" height="250px" width="400px">
+        </div>
+        <div id="right">
+            <img src="https://i.ytimg.com/vi/oyA7Ucnmje4/maxresdefault.jpg" 
+            alt="" height="250px" width="300px">
+        </div>
+        <div id="right">
+            <img src="https://imgmedia.lbb.in/media/2022/01/61e7be0d8db24021a0825254_1642577421930.jpg" 
+            alt="" height="250px" width="400px">
+        </div>
+        
+    </div>
+        </nav>
+</header>
+</body>
+</html>
